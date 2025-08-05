@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus App - Seu Organizador de Tarefas Retro</title>
+    <meta name="description" content="Focus App - O organizador de tarefas mais épico do universo com tema retro gaming">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-container"></div>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="pixel-logo">NicoDev</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-text"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <span class="pixel-text">FOCUS_APP</span>
+                <div class="cursor-blink">_</div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#features" class="nav-link">FUNÇÕES</a></li>
+                <li><a href="#screenshots" class="nav-link">TELAS</a></li>
+                <li><a href="#download" class="nav-link">BAIXE AGORA</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="glitch-text" data-text="FOCUS APP">FOCUS APP</span>
+                    </h1>
+                    <p class="hero-subtitle">O ORGANIZADOR DE TAREFAS MAIS ÉPICO DO UNIVERSO</p>
+                    <p class="hero-description">
+                        Transforme sua produtividade em uma aventura épica! Complete tarefas, ganhe XP, 
+                        desbloqueie conquistas e torne-se o mestre da organização.
+                    </p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10000">0</div>
+                            <div class="stat-label">USUÁRIOS ATIVOS</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50000">0</div>
+                            <div class="stat-label">TAREFAS COMPLETAS</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label">% SATISFAÇÃO</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" id="download-btn">
+                            <span>▶ BAIXAR AGORA</span>
+                            <div class="btn-effect"></div>
+                        </button>
+                        <button class="btn btn-secondary" id="demo-btn">
+                            <span>🎮 VER DEMO</span>
+                            <div class="btn-effect"></div>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-frame">
+                            <div class="phone-screen">
+                                <div class="app-interface">
+                                    <div class="app-header">
+                                        <div class="app-title">FOCUS APP</div>
+                                        <div class="app-level">LVL 15</div>
+                                        <div class="app-coins">1,250 ⭐</div>
+                                    </div>
+                                    <div class="progress-section">
+                                        <div class="xp-bar">
+                                            <div class="xp-fill"></div>
+                                        </div>
+                                        <div class="xp-text">2,400 / 3,000 XP</div>
+                                    </div>
+                                    <div class="task-list">
+                                        <div class="task-item completed">
+                                            <div class="task-checkbox">✓</div>
+                                            <div class="task-text">Finalizar landing page</div>
+                                            <div class="task-xp">+50 XP</div>
+                                        </div>
+                                        <div class="task-item">
+                                            <div class="task-checkbox"></div>
+                                            <div class="task-text">Estudar JavaScript</div>
+                                            <div class="task-xp">+75 XP</div>
+                                        </div>
+                                        <div class="task-item">
+                                            <div class="task-checkbox"></div>
+                                            <div class="task-text">Exercitar-se</div>
+                                            <div class="task-xp">+30 XP</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="pixel-title">TAREFAS ÉPICAS</span>
+            </h2>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">🎮</div>
+                    <h3 class="feature-title">GAMIFICAÇÃO TOTAL</h3>
+                    <p class="feature-description">
+                        Sistema completo de níveis, XP, conquistas e recompensas que tornam 
+                        suas tarefas diárias uma aventura viciante.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">SUPER ORGANIZAÇÃO</h3>
+                    <p class="feature-description">
+                        Organize tarefas por projetos, categorias, prioridades e prazos. 
+                        Nunca mais esqueça uma deadline importante.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">SISTEMA DE CONQUISTAS</h3>
+                    <p class="feature-description">
+                        Desbloqueie medals, troféus e títulos especiais conforme completa 
+                        desafios e atinge metas de produtividade.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">ANALYTICS AVANÇADO</h3>
+                    <p class="feature-description">
+                        Relatórios detalhados sobre sua produtividade, tempo gasto em tarefas 
+                        e estatísticas de progresso.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">🔔</div>
+                    <h3 class="feature-title">NOTIFICAÇÕES SMART</h3>
+                    <p class="feature-description">
+                        Lembretes inteligentes que se adaptam à sua rotina e preferências, 
+                        sem ser invasivo.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">🌙</div>
+                    <h3 class="feature-title">MODO NOTURNO</h3>
+                    <p class="feature-description">
+                        Interface escura que protege seus olhos durante o uso noturno, 
+                        com temas personalizáveis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="pixel-title">CAPTURAS DE TELA</span>
+            </h2>
+            <div class="screenshots-carousel">
+                <div class="screenshot-item active">
+                    <div class="screenshot-frame">
+                        <div class="screenshot-content">
+                            <div class="mock-screen dashboard">
+                                <div class="dash-header">DASHBOARD</div>
+                                <div class="dash-stats">
+                                    <div class="dash-stat">
+                                        <div class="stat-value">15</div>
+                                        <div class="stat-name">NÍVEL</div>
+                                    </div>
+                                    <div class="dash-stat">
+                                        <div class="stat-value">1,250</div>
+                                        <div class="stat-name">PONTOS</div>
+                                    </div>
+                                </div>
+                                <div class="dash-progress">
+                                    <div class="progress-fill-demo"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Dashboard Principal</h3>
+                </div>
+                <div class="screenshot-item">
+                    <div class="screenshot-frame">
+                        <div class="screenshot-content">
+                            <div class="mock-screen tasks">
+                                <div class="tasks-header">MINHAS TAREFAS</div>
+                                <div class="task-demo completed">✓ Tarefa Completa</div>
+                                <div class="task-demo">○ Tarefa Pendente</div>
+                                <div class="task-demo">○ Outra Tarefa</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Lista de Tarefas</h3>
+                </div>
+                <div class="screenshot-item">
+                    <div class="screenshot-frame">
+                        <div class="screenshot-content">
+                            <div class="mock-screen achievements">
+                                <div class="achieve-header">CONQUISTAS</div>
+                                <div class="achievement-demo unlocked">🏆 Primeira Tarefa</div>
+                                <div class="achievement-demo unlocked">⭐ 10 Tarefas Completas</div>
+                                <div class="achievement-demo locked">🔒 Mestre da Produtividade</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Sistema de Conquistas</h3>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="download-content">
+                <h2 class="download-title">
+                    <span class="glitch-text" data-text="PRONTO PARA A AVENTURA?">PRONTO PARA A AVENTURA?</span>
+                </h2>
+                <p class="download-subtitle">
+                    Baixe o Focus App agora e transforme sua produtividade em um jogo viciante!
+                </p>
+                <div class="download-buttons">
+                    <button class="btn btn-download ios">
+                        <span>📱 App Store</span>
+                        <div class="btn-effect"></div>
+                    </button>
+                    <button class="btn btn-download android">
+                        <span>🤖 Google Play</span>
+                        <div class="btn-effect"></div>
+                    </button>
+                    <button class="btn btn-download web">
+                        <span>🌐 Versão Web</span>
+                        <div class="btn-effect"></div>
+                    </button>
+                </div>
+                <div class="download-features">
+                    <div class="download-feature">
+                        <span class="feature-check">✓</span>
+                        <span>Gratuito para sempre</span>
+                    </div>
+                    <div class="download-feature">
+                        <span class="feature-check">✓</span>
+                        <span>Sem anúncios invasivos</span>
+                    </div>
+                    <div class="download-feature">
+                        <span class="feature-check">✓</span>
+                        <span>Sincronização em nuvem</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">FOCUS_APP</div>
+                    <p class="footer-tagline">APP PERFEITO PARA SUA ORGANIZAÇÃO DIÁRIA.</p>
+                </div>
+                <div class="footer-info">
+                    <div class="footer-section">
+                        <h4>DESENVOLVEDOR</h4>
+                        <p>Nicolas Furtado</p>
+                        <p class="dev-handle">@nicodev</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>TECNOLOGIAS</h4>
+                        <p>HTML5 • CSS3 • JavaScript</p>
+                        <p>Design Responsivo</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>CONTATO</h4>
+                        <p>nicfurtado2020@gmail.com</p>
+                        <p>linkedin.com/in/NicoDev2219</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Focus App. Todos os direitos reservados. Desenvolvido por Nicolas Furtado (nicodev)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Demo -->
+    <div id="demo-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🎮 DEMO INTERATIVA</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="demo-interface">
+                    <div class="demo-header">
+                        <span>FOCUS APP DEMO</span>
+                        <span>LVL 1</span>
+                    </div>
+                    <div class="demo-task-list">
+                        <div class="demo-task" data-points="10">
+                            <input type="checkbox" id="task1">
+                            <label for="task1">Experimentar o Focus App</label>
+                            <span class="task-points">+10 XP</span>
+                        </div>
+                        <div class="demo-task" data-points="25">
+                            <input type="checkbox" id="task2">
+                            <label for="task2">Criar primeira tarefa</label>
+                            <span class="task-points">+25 XP</span>
+                        </div>
+                        <div class="demo-task" data-points="50">
+                            <input type="checkbox" id="task3">
+                            <label for="task3">Completar tutorial</label>
+                            <span class="task-points">+50 XP</span>
+                        </div>
+                    </div>
+                    <div class="demo-stats">
+                        <div class="demo-xp">XP: <span id="demo-xp-count">0</span></div>
+                        <div class="demo-level">Nível: <span id="demo-level">1</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
